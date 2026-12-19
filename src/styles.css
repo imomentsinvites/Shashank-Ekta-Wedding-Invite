@@ -85,6 +85,9 @@ button.scratch-bottom-note:hover{filter:brightness(1.2);transform:translateY(-1p
 .event-divider:before,.event-divider:after{content:"";flex:1;height:1px;background:#b98342}
 .event-divider i{font-style:normal}
 .event-details{display:flex;flex-direction:column;gap:5px;font:600 23px/1.25 'Cormorant Garamond',serif;color:#4a2a25}
+.event-sub-events{display:flex;flex-direction:column;gap:9px;margin:8px auto 0;max-width:480px;color:#4a2a25;font:600 20px/1.35 'Cormorant Garamond',serif}
+.event-sub-event{margin:0}
+.event-sub-event-title{color:#6a1229;font-weight:700}
 .event-details p{margin:0}
 .event-time-line{font-variant-numeric:lining-nums tabular-nums;font-feature-settings:"lnum" 1,"tnum" 1}
 .event-time-value{display:inline-flex;align-items:baseline;gap:.16em;font-size:1.14em;font-weight:700;letter-spacing:.015em;font-variant-numeric:lining-nums tabular-nums;font-feature-settings:"lnum" 1,"tnum" 1}
@@ -186,6 +189,7 @@ footer{text-align:center;padding:14px 10px;background:#eddbd2;color:#9b806a;font
  .event-info-panel:before{border-radius:144px 144px 17px 17px}
  .event-info-panel h2{font-size:clamp(43px,10.8vw,62px);line-height:1.12;margin-top:12px;margin-bottom:6px}
   .event-details{font-size:20px;gap:4px}
+ .event-sub-events{font-size:18px;gap:8px}
  .event-eyebrow{font-size:clamp(12px,3.35vw,14px);letter-spacing:.045em;line-height:1.4}
  .event-date{font-size:16px;letter-spacing:.055em;line-height:1.35;margin-top:12px}
  .event-side-note{display:none}

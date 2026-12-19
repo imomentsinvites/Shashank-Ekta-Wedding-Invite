@@ -2,11 +2,6 @@ import { useEffect, useRef, useState } from "react";
 import type { CSSProperties } from "react";
 import { ExternalLink, MapPin } from "lucide-react";
 import type { WeddingEvent } from "../data/events";
-function renderTimeLine(value: string) {
- const match=value.match(/(\d{1,2}:\d{2})\s*([AP]M)/i);
- if(!match) return value;
- return <span className="event-time-value"><span className="event-time-number">{match[1]}</span><span className="event-time-period">{match[2]}</span></span>;
-}
 export default function EventSection({event}:{event:WeddingEvent}) {
  const sectionRef=useRef<HTMLElement>(null); const [active,setActive]=useState(false);
  useEffect(()=>{const node=sectionRef.current;if(!node)return;
@@ -21,7 +16,11 @@ export default function EventSection({event}:{event:WeddingEvent}) {
   <div className="event-content-wrap"><div className="event-info-panel">
    <span className="eyebrow event-eyebrow">{event.eyebrow}</span><span className="event-date">{event.dateLabel}</span>
    <h2 id={`${event.id}-title`}>{event.title}</h2><div className="event-divider"><i>✦</i></div>
-   {event.time&&<div className="event-details"><p className="event-time-line">{renderTimeLine(event.time)}</p></div>}
+   <div className="event-sub-events">
+    {event.subEvents.map((item)=><p className="event-sub-event" key={item.title}>
+     <span className="event-sub-event-title">{item.title}:</span> <span>{item.details}</span>
+    </p>)}
+   </div>
    <p className="event-location"><MapPin size={17}/>{event.venue}</p>
    <a className="event-map-link" href={event.mapUrl} target="_blank" rel="noreferrer">VIEW LOCATION <ExternalLink size={13}/></a>
   </div></div><span className="event-side-note" aria-hidden="true">A DAY TO REMEMBER</span>

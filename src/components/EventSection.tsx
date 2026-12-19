@@ -18,7 +18,7 @@ export default function EventSection({event}:{event:WeddingEvent}) {
    <h2 id={`${event.id}-title`}>{event.title}</h2><div className="event-divider"><i>✦</i></div>
    <div className="event-sub-events">
     {event.subEvents.map((item)=><div className="event-sub-event" key={item.title}>
-     <p><span className="event-sub-event-title">{item.title}:</span> <span>{item.details}</span></p>
+     <p><span className="event-sub-event-title">{item.title} :</span> <span>{item.details}</span></p>
      {item.location && <p className="event-sub-event-location">{item.location}</p>}
     </div>)}
    </div>

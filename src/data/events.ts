@@ -27,6 +27,6 @@ export const venueDetails = [
   { name:"Maharaja Agrasen Bhawan", address:"Maharaja Agrasen Samaj, Maharaja Agrasen Marg, Block A6, Sector 33, Noida, Uttar Pradesh – 201307",
     mapUrl:map("Maharaja Agrasen Bhawan, Maharaja Agrasen Samaj, Maharaja Agrasen Marg, Block A6, Sector 33, Noida, Uttar Pradesh 201307"), note:"Ghudchadi" },
   { name:"The Roman Palace Banquet", address:"Sector 121, Parthala Brg, Chowk, Noida, UP, 201316",
-    mapUrl:map("The Roman Palace Banquet, Sector 121, Parthala Brg, Chowk, Noida, UP, 201316"), note:"" },
+    mapUrl:map("The Roman Palace Banquet, Sector 121, Parthala Brg, Chowk, Noida, UP, 201316"), note:"Wedding" },
 ];
 export const rsvpContacts = ["9811603807","8130286942","8800184598","8527503992"];

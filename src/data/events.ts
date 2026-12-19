@@ -19,7 +19,7 @@ export const events: WeddingEvent[] = [
     subEvents: [
       { title: "Ghudchadi", details: "6:00 PM", location: "At Maharaja Agrasen Bhawan, Noida," },
       { title: "Chadhat", details: "7:30 PM", location: "Near The Roman Palace, Noida" },
-      { title: "Dinner", details: "9:00 PM" },
+      { title: "Dinner", details: "9:00 PM", location: "Ground Floor - Imperium, The Roman Palace, Noida" },
     ],
   },
 ];

@@ -231,7 +231,8 @@ export default function App() {
           <p className="awaiting-footer">WITH LOVE, JOY &amp; BLESSINGS</p>
         </div>
       </section>
-\n      <section className="rsvp-scene" id="rsvp">
+
+      <section className="rsvp-scene" id="rsvp">
         <div className="rsvp-border" aria-hidden="true" />
         <span className="eyebrow" data-reveal>YOUR PRESENCE IS OUR PRESENT</span>
         <h2 className="script-heading" data-reveal>R S V P</h2>

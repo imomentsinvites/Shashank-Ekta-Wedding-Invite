@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import type { CSSProperties } from "react";
-import { ExternalLink, MapPin } from "lucide-react";
+import { MapPin } from "lucide-react";
 import type { WeddingEvent } from "../data/events";
 export default function EventSection({event}:{event:WeddingEvent}) {
  const sectionRef=useRef<HTMLElement>(null); const [active,setActive]=useState(false);
@@ -17,12 +17,12 @@ export default function EventSection({event}:{event:WeddingEvent}) {
    <span className="eyebrow event-eyebrow">{event.eyebrow}</span><span className="event-date">{event.dateLabel}</span>
    <h2 id={`${event.id}-title`}>{event.title}</h2><div className="event-divider"><i>✦</i></div>
    <div className="event-sub-events">
-    {event.subEvents.map((item)=><p className="event-sub-event" key={item.title}>
-     <span className="event-sub-event-title">{item.title}:</span> <span>{item.details}</span>
-    </p>)}
+    {event.subEvents.map((item)=><div className="event-sub-event" key={item.title}>
+     <p><span className="event-sub-event-title">{item.title}:</span> <span>{item.details}</span></p>
+     {item.location && <p className="event-sub-event-location">{item.location}</p>}
+    </div>)}
    </div>
    <p className="event-location"><MapPin size={17}/>{event.venue}</p>
-   <a className="event-map-link" href={event.mapUrl} target="_blank" rel="noreferrer">VIEW LOCATION <ExternalLink size={13}/></a>
   </div></div><span className="event-side-note" aria-hidden="true">A DAY TO REMEMBER</span>
  </section>;
 }

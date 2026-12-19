@@ -5,7 +5,7 @@ const GOOGLE_CALENDAR_URL = "https://calendar.google.com/calendar/render?" + new
   action: "TEMPLATE",
   text: "Shashank & Ekta - Wedding",
   dates: "20270225/20270226",
-  location: "The Romania Palace Banquet, Ground Floor-Imperium, Sector 121, Noida, Uttar Pradesh 201316",
+  location: "The Roman Palace Banquet, Ground Floor-Imperium, Sector 121, Noida, Uttar Pradesh 201316",
   details: "Shashank & Ekta's wedding celebration.",
 }).toString();
 
